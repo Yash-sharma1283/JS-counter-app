@@ -1,0 +1,42 @@
+* {
+  border: 0;
+  margin: 0;
+}
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+@mixin flex-Layout() {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main {
+  height: 100%;
+  width: 100%;
+  @include flex-Layout();
+  background-color: #4B543B;
+  font-size: 1.5rem;
+  color:#3c462b;
+  #container {
+    background-color: #B57F50;
+    padding: 3rem;
+    border-radius: 40px;
+    @include flex-Layout();
+    flex-direction: column;
+    button:hover {
+      cursor: pointer;
+      background-color: crimson;
+    }
+    button:active{
+      scale: 0.95;
+      background-color: crimson;
+    }
+    button {
+      margin: 0.5rem;
+      padding: 10px 20px;
+      border-radius: 10px;
+    }
+  }
+}

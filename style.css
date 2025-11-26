@@ -1,0 +1,43 @@
+* {
+  border: 0;
+  margin: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #4B543B;
+  font-size: 1.5rem;
+  color: #3c462b;
+}
+main #container {
+  background-color: #B57F50;
+  padding: 3rem;
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+main #container button:hover {
+  cursor: pointer;
+  background-color: crimson;
+}
+main #container button:active {
+  scale: 0.95;
+  background-color: crimson;
+}
+main #container button {
+  margin: 0.5rem;
+  padding: 10px 20px;
+  border-radius: 10px;
+}/*# sourceMappingURL=style.css.map */
